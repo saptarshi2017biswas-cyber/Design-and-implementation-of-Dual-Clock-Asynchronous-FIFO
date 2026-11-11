@@ -17,7 +17,7 @@ output reg overflow;
 output reg underflow;
 
 parameter fifo_depth = 16;
-//parameter data_width = 8;
+parameter data_width = 8;
 parameter address_size = 5;
 
 reg [address_size-1:0] wr_ptr;
